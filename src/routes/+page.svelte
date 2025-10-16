@@ -93,6 +93,7 @@
     {@render sidebarInner()}
   </Navigation>
 
+  <!-- Navigation with object as class -->
   <Navigation
     layout="sidebar"
     class={{
