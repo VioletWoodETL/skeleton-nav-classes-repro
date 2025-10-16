@@ -82,7 +82,7 @@
   </Navigation.Footer>
 {/snippet}
 
-<div class="grid grid-cols-2">
+<div class="grid grid-cols-3">
   <!-- Same Navigation from documentation -->
   <Navigation layout="sidebar" class="grid grid-rows-[auto_1fr_auto] gap-4">
     {@render sidebarInner()}
@@ -90,6 +90,17 @@
 
   <!-- Navigation with array as class -->
   <Navigation layout="sidebar" class={["grid grid-rows-[auto_1fr_auto] gap-4"]}>
+    {@render sidebarInner()}
+  </Navigation>
+
+  <Navigation
+    layout="sidebar"
+    class={{
+      grid: true,
+      "grid-rows-[auto_1fr_auto]": true,
+      "gap-4": true,
+    }}
+  >
     {@render sidebarInner()}
   </Navigation>
 </div>
